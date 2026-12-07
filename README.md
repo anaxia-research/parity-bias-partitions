@@ -1,6 +1,6 @@
 # Parity bias for partitions separated by parity
 
-Lean 4 formalization for the paper *Proof of a Parity Bias Conjecture for Partitions with Parts Separated by Parity* by Deep Bhattacharjee and Priyanka Samal.
+Lean 4 formalization for the paper *Proof of a Parity Bias Conjecture for Partitions with Parts Separated by Parity* by Deep Bhattacharjee, Priyanka Samal and Catherine Demetriades.
 
 The paper proves that q_ed^ou(2m) ≤ p(m) for every m ≥ 1, with equality only for m = 1 and m = 3, and hence that q_od^eu(n) > q_ed^ou(n) for every even n > 6.
 
